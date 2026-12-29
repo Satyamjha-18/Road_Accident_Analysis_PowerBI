@@ -1,12 +1,8 @@
 # 🚦 Road Accident Analysis | Power BI Dashboard 
 
-<p align="center">
-
   **Turning Road Accident Data into Meaningful Insights**
 
   An interactive Power BI dashboard designed to explore road accident trends, understand accident severity, and uncover patterns that can support better road safety decisions.
-
-</p>
 
 ---
 
