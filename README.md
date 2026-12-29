@@ -117,7 +117,6 @@ Through this project, I strengthened my understanding of:
 - Build automated data refresh functionality.
 
 ## 👨‍💻 Author
-
 **Satyam Kumar**
 
 B.Tech | Computer Science & Engineering (AI & ML)
