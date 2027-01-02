@@ -6,6 +6,7 @@
 
 ---
 
+
 ## 📌 Project Overview
 
 Road accidents are a major concern for public safety. Understanding when, where, and how accidents occur can help identify risk patterns and improve road safety awareness.
